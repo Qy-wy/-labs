@@ -1,0 +1,11 @@
+﻿  Header.cpp
+C:\Программирование на с++, лаб\5.2 перегр+шабл\Header.cpp(35,15): warning C4244: аргумент: преобразование "time_t" в "unsigned int", возможна потеря данных
+C:\Программирование на с++, лаб\5.2 перегр+шабл\Header.cpp(46,15): warning C4244: аргумент: преобразование "time_t" в "unsigned int", возможна потеря данных
+C:\Программирование на с++, лаб\5.2 перегр+шабл\Header.cpp(50,43): warning C4244: =: преобразование "double" в "float", возможна потеря данных
+5.2 перегр+шабл.obj : error LNK2019: ссылка на неразрешенный внешний символ "void __cdecl Arr_Init_Up<int>(int * const,int)" (??$Arr_Init_Up@H@@YAXQEAHH@Z) в функции main.
+5.2 перегр+шабл.obj : error LNK2019: ссылка на неразрешенный внешний символ "void __cdecl Arr_Init_Down<int>(int * const,int)" (??$Arr_Init_Down@H@@YAXQEAHH@Z) в функции main.
+5.2 перегр+шабл.obj : error LNK2019: ссылка на неразрешенный внешний символ "void __cdecl Arr_Init_Rand<int>(int * const,int)" (??$Arr_Init_Rand@H@@YAXQEAHH@Z) в функции main.
+5.2 перегр+шабл.obj : error LNK2019: ссылка на неразрешенный внешний символ "void __cdecl Arr_Cout<int>(int * const,int)" (??$Arr_Cout@H@@YAXQEAHH@Z) в функции main.
+5.2 перегр+шабл.obj : error LNK2019: ссылка на неразрешенный внешний символ "void __cdecl SortInsertBin<int>(int * const,int,int &,int &)" (??$SortInsertBin@H@@YAXQEAHHAEAH1@Z) в функции main.
+5.2 перегр+шабл.obj : error LNK2019: ссылка на неразрешенный внешний символ "void __cdecl QuickSort<int>(int * const,int,int)" (??$QuickSort@H@@YAXQEAHHH@Z) в функции main.
+C:\Программирование на с++, лаб\5.2 перегр+шабл\x64\Debug\5.2 перегр+шабл.exe : fatal error LNK1120: неразрешенных внешних элементов: 6

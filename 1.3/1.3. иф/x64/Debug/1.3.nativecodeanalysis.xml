@@ -1,0 +1,137 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<DEFECTS>
+  <DEFECT>
+    <SFA>
+      <FILEPATH>C:\Программирование на с++, лаб\1.3\</FILEPATH>
+      <FILENAME>1.3.cpp</FILENAME>
+      <LINE>20</LINE>
+      <COLUMN>10</COLUMN>
+    </SFA>
+    <DEFECTCODE>6001</DEFECTCODE>
+    <DESCRIPTION>Использование неинициализированной памяти "x4".</DESCRIPTION>
+    <FUNCTION>main</FUNCTION>
+    <DECORATED>main</DECORATED>
+    <FUNCLINE>3</FUNCLINE>
+    <PROBABILITY>1</PROBABILITY>
+    <RANK>3</RANK>
+    <CATEGORY>
+      <RULECATEGORY>mspft</RULECATEGORY>
+    </CATEGORY>
+    <PATH>
+      <SFA>
+        <FILEPATH>C:\Программирование на с++, лаб\1.3\</FILEPATH>
+        <FILENAME>1.3.cpp</FILENAME>
+        <LINE>5</LINE>
+        <COLUMN>9</COLUMN>
+      </SFA>
+      <SFA>
+        <FILEPATH>C:\Программирование на с++, лаб\1.3\</FILEPATH>
+        <FILENAME>1.3.cpp</FILENAME>
+        <LINE>5</LINE>
+        <COLUMN>13</COLUMN>
+      </SFA>
+      <SFA>
+        <FILEPATH>C:\Программирование на с++, лаб\1.3\</FILEPATH>
+        <FILENAME>1.3.cpp</FILENAME>
+        <LINE>5</LINE>
+        <COLUMN>17</COLUMN>
+      </SFA>
+      <SFA>
+        <FILEPATH>C:\Программирование на с++, лаб\1.3\</FILEPATH>
+        <FILENAME>1.3.cpp</FILENAME>
+        <LINE>5</LINE>
+        <COLUMN>21</COLUMN>
+        <KEYEVENT>
+          <ID>1</ID>
+          <KIND>declaration</KIND>
+          <IMPORTANCE>Essential</IMPORTANCE>
+          <MESSAGE>Инициализация "x4" не выполнена</MESSAGE>
+        </KEYEVENT>
+      </SFA>
+      <SFA>
+        <FILEPATH>C:\Программирование на с++, лаб\1.3\</FILEPATH>
+        <FILENAME>1.3.cpp</FILENAME>
+        <LINE>5</LINE>
+        <COLUMN>25</COLUMN>
+      </SFA>
+      <SFA>
+        <FILEPATH>C:\Программирование на с++, лаб\1.3\</FILEPATH>
+        <FILENAME>1.3.cpp</FILENAME>
+        <LINE>6</LINE>
+        <COLUMN>6</COLUMN>
+      </SFA>
+      <SFA>
+        <FILEPATH>C:\Программирование на с++, лаб\1.3\</FILEPATH>
+        <FILENAME>1.3.cpp</FILENAME>
+        <LINE>7</LINE>
+        <COLUMN>5</COLUMN>
+      </SFA>
+      <SFA>
+        <FILEPATH>C:\Программирование на с++, лаб\1.3\</FILEPATH>
+        <FILENAME>1.3.cpp</FILENAME>
+        <LINE>8</LINE>
+        <COLUMN>6</COLUMN>
+      </SFA>
+      <SFA>
+        <FILEPATH>C:\Программирование на с++, лаб\1.3\</FILEPATH>
+        <FILENAME>1.3.cpp</FILENAME>
+        <LINE>9</LINE>
+        <COLUMN>5</COLUMN>
+      </SFA>
+      <SFA>
+        <FILEPATH>C:\Программирование на с++, лаб\1.3\</FILEPATH>
+        <FILENAME>1.3.cpp</FILENAME>
+        <LINE>10</LINE>
+        <COLUMN>6</COLUMN>
+      </SFA>
+      <SFA>
+        <FILEPATH>C:\Программирование на с++, лаб\1.3\</FILEPATH>
+        <FILENAME>1.3.cpp</FILENAME>
+        <LINE>11</LINE>
+        <COLUMN>5</COLUMN>
+      </SFA>
+      <SFA>
+        <FILEPATH>C:\Программирование на с++, лаб\1.3\</FILEPATH>
+        <FILENAME>1.3.cpp</FILENAME>
+        <LINE>12</LINE>
+        <COLUMN>8</COLUMN>
+        <KEYEVENT>
+          <ID>2</ID>
+          <KIND>branch</KIND>
+          <IMPORTANCE>Full</IMPORTANCE>
+          <MESSAGE>Пропустить эту ветвь (предполагается, что "x2&lt;x1" равно false)</MESSAGE>
+        </KEYEVENT>
+      </SFA>
+      <SFA>
+        <FILEPATH>C:\Программирование на с++, лаб\1.3\</FILEPATH>
+        <FILENAME>1.3.cpp</FILENAME>
+        <LINE>16</LINE>
+        <COLUMN>8</COLUMN>
+        <KEYEVENT>
+          <ID>3</ID>
+          <KIND>branch</KIND>
+          <IMPORTANCE>Full</IMPORTANCE>
+          <MESSAGE>Пропустить эту ветвь (предполагается, что "x3&gt;x2" равно false)</MESSAGE>
+        </KEYEVENT>
+      </SFA>
+      <SFA>
+        <FILEPATH>C:\Программирование на с++, лаб\1.3\</FILEPATH>
+        <FILENAME>1.3.cpp</FILENAME>
+        <LINE>20</LINE>
+        <COLUMN>8</COLUMN>
+      </SFA>
+      <SFA>
+        <FILEPATH>C:\Программирование на с++, лаб\1.3\</FILEPATH>
+        <FILENAME>1.3.cpp</FILENAME>
+        <LINE>20</LINE>
+        <COLUMN>10</COLUMN>
+        <KEYEVENT>
+          <ID>4</ID>
+          <KIND>usage</KIND>
+          <IMPORTANCE>Essential</IMPORTANCE>
+          <MESSAGE>"x4" используется, но, возможно, не инициализировано</MESSAGE>
+        </KEYEVENT>
+      </SFA>
+    </PATH>
+  </DEFECT>
+</DEFECTS>

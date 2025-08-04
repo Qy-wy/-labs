@@ -1,0 +1,4 @@
+﻿  linear list.cpp
+C:\Программирование на с++, лаб\Files\linear list\linear list.cpp(10,12): warning C4244: аргумент: преобразование "time_t" в "unsigned int", возможна потеря данных
+C:\Программирование на с++, лаб\Files\linear list\MyList.h(258): warning C4715: MyList<int>::operator[]: значение возвращается не при всех путях выполнения
+  linear list.vcxproj -> C:\Программирование на с++, лаб\Files\linear list\x64\Debug\linear list.exe

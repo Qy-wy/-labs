@@ -1,0 +1,5 @@
+﻿  mat.cpp
+D:\liyts\Project1\mat\mat\mat.cpp(6,9): error C2065: x: необъявленный идентификатор
+D:\liyts\Project1\mat\mat\mat.cpp(7,11): error C2065: x: необъявленный идентификатор
+D:\liyts\Project1\mat\mat\mat.cpp(8,22): error C2065: x: необъявленный идентификатор
+D:\liyts\Project1\mat\mat\mat.cpp(8,35): error C2065: y: необъявленный идентификатор
